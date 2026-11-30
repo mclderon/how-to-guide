@@ -6,112 +6,130 @@
     <title>College Freshman Essentials on a Budget | The Freshman Edit</title>
     <meta name="description" content="Discover affordable college freshman essentials, dorm room must-haves, backpack necessities, and money-saving tips for your first year of college.">
     <style>
+        :root {
+            --pink: #f6d8df;
+            --dark: #49343c;
+            --cream: #fffaf7;
+            --accent: #a34568;
+        }
         * { box-sizing: border-box; }
         body {
             margin: 0;
-            font-family: Arial, sans-serif;
-            background: #fff8f6;
-            color: #49363e;
-            line-height: 1.8;
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--cream);
+            color: var(--dark);
+            line-height: 1.7;
         }
-        .disclaimer {
-            background: #f5e5e9;
+        .notice {
+            background: var(--dark);
+            color: white;
             text-align: center;
-            padding: 12px 20px;
-            font-size: 12px;
+            padding: 12px 18px;
+            font-size: 13px;
         }
         header {
+            background: var(--pink);
             text-align: center;
-            padding: 25px 15px;
-            background: white;
+            padding: 28px 15px;
         }
-        header h1 {
+        .logo {
             font-family: Georgia, serif;
-            color: #a65d78;
-            margin-bottom: 0;
+            font-size: 36px;
+            font-weight: bold;
+            margin: 0;
         }
+        .tagline { margin: 5px 0 18px; }
         nav {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 20px;
-            padding: 15px;
+            gap: 10px 22px;
         }
         nav a {
-            color: #87445f;
+            color: var(--dark);
             text-decoration: none;
             font-weight: bold;
         }
-        .hero {
-            background: #f4dce5;
-            text-align: center;
-            padding: 55px 20px;
-        }
-        .hero h2 {
-            font-family: Georgia, serif;
-            font-size: clamp(28px, 5vw, 42px);
-            line-height: 1.3;
+        nav a:hover, nav a:focus {
+            color: var(--accent);
+            text-decoration: underline;
         }
         main {
-            max-width: 900px;
+            max-width: 1050px;
             margin: auto;
             padding: 30px 20px;
         }
-        section {
+        .hero {
+            background: #fcebef;
+            text-align: center;
+            padding: 55px 20px;
+            border-radius: 18px;
+        }
+        h1, h2, h3 {
+            font-family: Georgia, serif;
+            line-height: 1.3;
+        }
+        h1 { font-size: clamp(32px, 5vw, 52px); }
+        h2 { font-size: 29px; }
+        .content {
             background: white;
             padding: 25px;
-            margin-bottom: 25px;
+            margin-top: 25px;
+            border: 1px solid #f1dce2;
             border-radius: 15px;
         }
-        h2, h3 {
-            color: #a65d78;
-            font-family: Georgia, serif;
-        }
-        a { color: #87445f; }
+        a { color: var(--accent); }
         .tip {
-            background: #fcebf0;
+            background: #fcebef;
             padding: 18px;
             border-radius: 10px;
         }
         footer {
             text-align: center;
-            background: #f4dce5;
-            padding: 25px 15px;
+            background: var(--pink);
+            padding: 28px 18px;
+        }
+        footer nav { margin: 15px 0; }
+        footer .notice { border-radius: 8px; }
+        @media (max-width: 700px) {
+            .hero { padding: 40px 18px; }
+            .logo { font-size: 30px; }
+            nav { gap: 10px 15px; }
         }
     </style>
 </head>
 <body>
 
-<div class="disclaimer">
+<div class="notice">
     This is a fictional website created for educational purposes as part of MKTG:4400 at the University of Iowa. It is not a real business.
 </div>
 
 <header>
-    <h1>The Freshman Edit ♡</h1>
-    <p>Your college big sister, one tip at a time.</p>
-    <nav>
+    <p class="logo">The Freshman Edit ♡</p>
+    <p class="tagline">Your college big sister, one tip at a time.</p>
+    <nav aria-label="Main navigation">
         <a href="index.html">Home</a>
-        <a href="going-out.html">Going Out</a>
-        <a href="hair.html">Hair</a>
-        <a href="beauty.html">Beauty</a>
-        <a href="essentials.html">Essentials</a>
+        <a href="frat-party-outfits.html">Going Out</a>
+        <a href="curly-hairstyles.html">Hair</a>
+        <a href="affordable-makeup.html">Beauty</a>
+        <a href="essentials.html" aria-current="page">Essentials</a>
     </nav>
 </header>
 
-<div class="hero">
-    <p>COLLEGE LIFE • DORM ROOM • BUDGET TIPS</p>
-    <h2>College Freshman Essentials on a Budget</h2>
-    <p>Everything you actually need for freshman year, without spending your entire savings.</p>
-</div>
-
 <main>
-    <section>
+    <section class="hero">
+        <p>COLLEGE LIFE • DORM ROOM • BUDGET TIPS</p>
+        <h1>College Freshman Essentials on a Budget</h1>
+        <p>Everything you actually need for freshman year, without spending your entire savings.</p>
+    </section>
+
+    <section class="content">
         <h2>Hey girl, let's get you college-ready!</h2>
         <p>Preparing for freshman year can feel overwhelming, especially when social media makes it seem like you need an entirely new wardrobe, a perfectly decorated dorm room, and every trending beauty product. The truth is that you can have an amazing college experience without buying everything you see online.</p>
         <p>This guide covers affordable college freshman essentials that will make your everyday routine easier. Start with the basics, figure out what works for your lifestyle, and give yourself time to settle into your new home before making unnecessary purchases.</p>
     </section>
 
-    <section>
+    <section class="content">
         <h2>1. Dorm Room Essentials</h2>
         <p>Your dorm room will become your home away from home, so focus on making it comfortable and functional. Before shopping, check what your university provides and what items are allowed in your residence hall.</p>
         <ul>
@@ -125,7 +143,7 @@
         <p>Coordinate with your roommate before purchasing shared items. You probably do not need two microwaves, two rugs, or duplicate cleaning supplies. Shopping together can save money and prevent unnecessary clutter.</p>
     </section>
 
-    <section>
+    <section class="content">
         <h2>2. What to Keep in Your College Backpack</h2>
         <p>College days can be long, especially when you have multiple classes, meetings, and activities. Keeping a few essentials in your backpack can help you feel prepared without having to return to your dorm between classes.</p>
         <ul>
@@ -139,14 +157,14 @@
         <p>Choose a backpack that is comfortable to carry and has enough space for your everyday supplies. You do not need an expensive designer bag to look put together on campus.</p>
     </section>
 
-    <section>
+    <section class="content">
         <h2>3. Affordable Fashion and Beauty Essentials</h2>
         <p>Building a college wardrobe does not mean replacing everything in your closet. Start with versatile pieces that you can wear to class, dinner with friends, and weekend activities. Comfortable jeans, basic tops, sneakers, and a cozy sweatshirt are great starting points.</p>
         <p>For beauty products, focus on items you already know and love. A simple makeup routine and a few reliable hair products can save both time and money during busy mornings.</p>
-        <p>Check out our <a href="beauty.html">affordable makeup guide</a>, <a href="hair.html">easy college hairstyles</a>, and <a href="going-out.html">college party outfit ideas</a> for more inspiration.</p>
+        <p>Check out our <a href="affordable-makeup.html">affordable makeup guide</a>, <a href="curly-hairstyles.html">easy college hairstyles</a>, and <a href="frat-party-outfits.html">college party outfit ideas</a> for more inspiration.</p>
     </section>
 
-    <section>
+    <section class="content">
         <h2>4. How to Save Money During Freshman Year</h2>
         <p>One of the biggest adjustments in college is learning how to manage your own spending. Small purchases like coffee, takeout, and impulse shopping can add up quickly. Creating a weekly budget can help you enjoy college while keeping track of your expenses.</p>
         <p>Look for student discounts, shop secondhand, compare prices, and take advantage of free campus events. Before buying something new, ask yourself whether you genuinely need it or simply want it because everyone else seems to have it.</p>
@@ -156,7 +174,7 @@
         </div>
     </section>
 
-    <section>
+    <section class="content">
         <h2>Your Freshman Year Reminder</h2>
         <p>College is about discovering who you are, meeting new people, and creating memories. You do not need the trendiest clothes or the most aesthetic dorm room to belong. Start with these college freshman essentials, spend intentionally, and remember that confidence comes from being yourself.</p>
         <p>You've got this, girl!</p>
@@ -165,16 +183,16 @@
 </main>
 
 <footer>
-    <h3>The Freshman Edit ♡</h3>
+    <p><strong>The Freshman Edit ♡</strong></p>
     <p>Confidence looks good on you.</p>
-    <nav>
+    <nav aria-label="Footer navigation">
         <a href="index.html">Home</a>
-        <a href="going-out.html">Going Out</a>
-        <a href="hair.html">Hair</a>
-        <a href="beauty.html">Beauty</a>
+        <a href="frat-party-outfits.html">Going Out</a>
+        <a href="curly-hairstyles.html">Hair</a>
+        <a href="affordable-makeup.html">Beauty</a>
         <a href="essentials.html">Essentials</a>
     </nav>
-    <p class="disclaimer">This is a fictional website created for educational purposes as part of MKTG:4400 at the University of Iowa. It is not a real business.</p>
+    <div class="notice">This is a fictional website created for educational purposes as part of MKTG:4400 at the University of Iowa. It is not a real business.</div>
 </footer>
 
 </body>
